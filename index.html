@@ -73,6 +73,8 @@
   /* Lumen Core's card: neon geometry on near-black in both themes, a cyan rim and soft glow (ClaudeGame D-044). */
   .card.core { background: #03040c; border-color: #1b2a55;
     box-shadow: inset 0 0 0 1px rgba(64, 224, 255, .12), 0 0 28px rgba(64, 120, 255, .10); }
+  /* The arcade's share image ends in a light-blue stripe; crop it off here. */
+  .card img.crop-stripe { aspect-ratio: 1200 / 612; object-position: top; }
   .card.core img { background: #03040c; }
   .card.core h2 { color: #6ff3ff; text-shadow: 0 0 10px rgba(64, 224, 255, .45); }
   .card.core p { color: #a9b6d8; }
@@ -133,7 +135,7 @@
       </div>
     </li>
     <li class="card">
-      <img src="img/emergent-arcade.webp" width="800" height="420" loading="lazy" decoding="async" alt="">
+      <img class="crop-stripe" src="https://avatar-coco-love.github.io/emergent-arcade/assets/og/arcade.png" loading="lazy" decoding="async" alt="">
       <div class="body">
         <h2><a href="https://avatar-coco-love.github.io/emergent-arcade/">Emergent Arcade</a></h2>
         <p>Tiny games, two or three moves each, all tangled in the same state. Achievements, a Daily Challenge and leaderboards.</p>
@@ -149,7 +151,7 @@
       </div>
     </li>
     <li class="card">
-      <img src="img/animal-mail-route.webp" width="800" height="420" loading="lazy" decoding="async" alt="">
+      <img src="https://avatar-coco-love.github.io/animal-mail-route/icons/share.png" loading="lazy" decoding="async" alt="">
       <div class="body">
         <h2><a href="https://avatar-coco-love.github.io/animal-mail-route/">Animal Mail Route</a></h2>
         <p>A mail delivery game for preschoolers: drag each letter to the right animal friend's house. Works offline.</p>

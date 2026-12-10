@@ -6,11 +6,12 @@ Contact on the page is an X link (@_cody_clements); no phone number.
 
 - `index.html`: the page (one card per project; no build step).
 - `share.png`: link-preview image (1200×630) for when the page is shared.
-- `img/*.webp`: card images, one per game (800×420, WebP, 5–35 KB each). Each is
-  a real frame from the game, taken with Playwright from the game's own repo
-  served locally: Lumen Core mid-fight with The Triad (Surge), Gloamdeep at
-  dusk with the lantern lit, Emergent Arcade's daily (Coat Check), Foldwork's
-  first floor, Animal Mail Route's first letter, Watershed's map after a few years.
+- `img/*.webp`: card images (800×420, WebP, 5–35 KB each), each a real frame
+  from the game, taken with Playwright from the game's own repo served locally:
+  Lumen Core mid-fight with The Triad (Surge), Gloamdeep at dusk with the lantern
+  lit, Foldwork's first floor, Watershed's map after a few years. Emergent Arcade
+  and Animal Mail Route use their own share images, served from their sites
+  (owner's choice).
 - `qr.png`: QR code for the page's address. It never changes, so adding a
   project is just a new card in `index.html`.
 
