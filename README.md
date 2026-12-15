@@ -5,7 +5,10 @@ Home page with links to all my projects: https://avatar-coco-love.github.io/
 Contact on the page is an X link (@_cody_clements); no phone number.
 
 - `index.html`: the page (one card per project; no build step).
-- `share.png`: link-preview image (1200×630) for when the page is shared.
+- `share.jpg`: link-preview image (1200×630 JPEG, ~110 KB) for when the page is
+  shared: "My projects" over a 3×2 grid of the six games' card frames. Keep it
+  under 300 KB (WhatsApp and some other apps drop bigger preview images), and
+  give it a new file name when it changes so apps don't show a cached old one.
 - `img/*.webp`: card images (800×420, WebP, 5–35 KB each), each a real frame
   from the game, taken with Playwright from the game's own repo served locally:
   Lumen Core mid-fight with The Triad (Surge), Gloamdeep at dusk with the lantern
