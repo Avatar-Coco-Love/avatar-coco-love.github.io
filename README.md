@@ -12,7 +12,9 @@ Contact on the page is an X link (@_cody_clements); no phone number.
 - `img/*.webp`: card images (800×420, WebP, 5–35 KB each), each a real frame
   from the game, taken with Playwright from the game's own repo served locally:
   Lumen Core mid-fight with The Triad (Surge), Gloamdeep at dusk with the lantern
-  lit, Foldwork's first floor, Watershed's map after a few years. Emergent Arcade
+  lit, Foldwork's first floor, Watershed's map after a few years, TacticalRPG
+  mid-battle in round 2 (`?seed=7&auto=1`, HUD hidden, zoomed in), Worldtender's
+  free build with two Random bases, zoomed in (HUD hidden). Emergent Arcade
   and Animal Mail Route use their own share images, served from their sites
   (owner's choice).
 - `qr.png`: QR code for the page's address. It never changes, so adding a
@@ -23,7 +25,9 @@ Card order (owner's choice): [Lumen Core](https://avatar-coco-love.github.io/Cla
 [Emergent Arcade](https://avatar-coco-love.github.io/emergent-arcade/),
 [Foldwork](https://avatar-coco-love.github.io/foldwork/),
 [Animal Mail Route](https://avatar-coco-love.github.io/animal-mail-route/),
-then [Watershed](https://avatar-coco-love.github.io/watershed/).
+[Watershed](https://avatar-coco-love.github.io/watershed/),
+[TacticalRPG](https://avatar-coco-love.github.io/TacticalRPG/) (working title),
+then [Worldtender](https://avatar-coco-love.github.io/Worldtender/).
 Nexus Drift is off the page for now.
 
 `email-list/Code.gs`: the Apps Script behind the "Get updates" form. It lives
