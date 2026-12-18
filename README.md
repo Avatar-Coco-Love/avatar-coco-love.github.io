@@ -14,7 +14,8 @@ Contact on the page is an X link (@_cody_clements); no phone number.
   Lumen Core mid-fight with The Triad (Surge), Gloamdeep at dusk with the lantern
   lit, Foldwork's first floor, Watershed's map after a few years, TacticalRPG
   mid-battle in round 2 (`?seed=7&auto=1`, HUD hidden, zoomed in), Worldtender's
-  free build with two Random bases, zoomed in (HUD hidden). Emergent Arcade
+  free build with two Random bases, zoomed in (HUD hidden), Project Deity's
+  planet from the default seed at the starting view. Emergent Arcade
   and Animal Mail Route use their own share images, served from their sites
   (owner's choice).
 - `qr.png`: QR code for the page's address. It never changes, so adding a
@@ -27,7 +28,8 @@ Card order (owner's choice): [Lumen Core](https://avatar-coco-love.github.io/Cla
 [Animal Mail Route](https://avatar-coco-love.github.io/animal-mail-route/),
 [Watershed](https://avatar-coco-love.github.io/watershed/),
 [TacticalRPG](https://avatar-coco-love.github.io/TacticalRPG/) (working title),
-then [Worldtender](https://avatar-coco-love.github.io/Worldtender/).
+[Worldtender](https://avatar-coco-love.github.io/Worldtender/),
+then [Project Deity](https://avatar-coco-love.github.io/project-deity/) (working title).
 Nexus Drift is off the page for now.
 
 `email-list/Code.gs`: the Apps Script behind the "Get updates" form. It lives
